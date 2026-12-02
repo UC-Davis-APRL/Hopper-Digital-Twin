@@ -5,9 +5,9 @@ This is the APRL repository for the controls subteam digital twin model for the 
 ## Project overview
 
 - Top-level simulation model: `CompleteSystem.slx`
-- Core maathematical dynamics model: `Dynamics.m`
+- Core mathematical dynamics model: `Dynamics.m`
 - System update/link script: `UpdateSystem.m`
-- Rocket parameters: `Params/`
+- Physical Rocket parameters: `Params/`
 - Multibody CAD and Simscape assembly library: `Multibody/`
 
 ## Project structure

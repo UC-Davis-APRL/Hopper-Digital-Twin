@@ -45,7 +45,7 @@ betadot  = x(16);
 alpha_cmd = u_in(1);
 beta_cmd = u_in(2);
 T = u_in(3);
-
+rcs = u_in(4);
 
 %% helpers
 
@@ -136,7 +136,9 @@ tau_tvc = [
     Jbeta*betaddot*sin(alpha)
     ];
 
-tau = tau_thrust + tau_tvc;
+tau_rcs = [0;0;rcs];
+
+tau = tau_thrust + tau_tvc + tau_rcs;
 
 omegadot = I \ (tau - cross(omega,I*omega));
 
